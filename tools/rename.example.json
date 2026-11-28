@@ -1,0 +1,4 @@
+[
+  { "pkg": "com.android.settings", "name": "安卓设置" },
+  { "pkg": "com.coagent.tool", "name": "工程配置" }
+]
