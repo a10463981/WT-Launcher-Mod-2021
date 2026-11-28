@@ -5,7 +5,7 @@
 > **执行前把下面的 `TARGET` 信息与车机实际情况核对一遍；任何一项不符就停下来问用户，不要"试试看"。**
 
 ```yaml
-project: cs75plus-wt-launcher-21
+project: WT-Launcher-Mod-2021
 platform:
   car: 长安 CS75 PLUS 2021/2022 一代
   head_unit: 梧桐 S311_ICA (NXP i.MX8)

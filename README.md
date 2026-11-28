@@ -12,7 +12,7 @@
 |---|---|
 | 系统包（刷到 20230710） | [cs75plus-2021-firmware](https://github.com/a10463981/cs75plus-2021-firmware) |
 | root / 刷机工具 | [cs75plus-2021-root](https://github.com/a10463981/cs75plus-2021-root) |
-| **换桌面（本仓库）** | cs75plus-wt-launcher-21 |
+| **换桌面（本仓库）** | WT-Launcher-Mod-2021 |
 
 > ⚠️ 装之前先确认版本：`adb shell getprop ro.wt.version`
 > 不是 `...T0548-202307010024` 就先刷系统包，否则可能黑屏。
@@ -49,7 +49,7 @@
 | 桌面版本 | `com.android.launcherWT` **1.0.85.f**（versionCode 10085005） |
 
 > ⚠️ 换固件 / 换桌面版本请勿直接刷本仓库的 APK：偏移和表结构都可能不同，先按 `docs/` 里的方法确认再动手。
-> ⚠️ 20 款（`com.android.launcherWT 1.8.x`，Android 4.4.2）**不通用**，见 [a10463981/WT-Launcher-Mod](https://github.com/a10463981/WT-Launcher-Mod)。
+> ⚠️ 20 款（`com.android.launcherWT 1.8.x`，Android 4.4.2）**不通用**，见 [a10463981/WT-Launcher-Mod-2020](https://github.com/a10463981/WT-Launcher-Mod-2020)。
 
 ## 快速开始
 
@@ -84,7 +84,7 @@
 
 ## 相关项目
 
-- [WT-Launcher-Mod](https://github.com/a10463981/WT-Launcher-Mod) —— 20 款（Android 4.4.2）同名项目，思路一致，类名/偏移不同。
+- [WT-Launcher-Mod-2020](https://github.com/a10463981/WT-Launcher-Mod-2020) —— 20 款（Android 4.4.2）同名项目，思路一致，类名/偏移不同。
 
 ## License
 
