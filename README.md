@@ -2,6 +2,21 @@
 
 > 长安 CS75 PLUS 2021 款 · 梧桐车机 `S311_ICA`（Android 9）
 > 原厂桌面包 `com.android.launcherWT` 的白名单 / 改名 / 图标定制，附完整安装与回滚步骤。
+>
+> **作者：a10463981** ｜ **公益免费，不收取任何费用，禁止倒卖**
+> **仅适配固件：`S311_ICA-NIMX8-CHI-1.5R-CA-T0548-202307010024`（俗称 20230710 版）**
+
+## 配套三个仓库
+
+| 用途 | 仓库 |
+|---|---|
+| 系统包（刷到 20230710） | [cs75plus-2021-firmware](https://github.com/a10463981/cs75plus-2021-firmware) |
+| root / 刷机工具 | [cs75plus-2021-root](https://github.com/a10463981/cs75plus-2021-root) |
+| **换桌面（本仓库）** | cs75plus-wt-launcher-21 |
+
+> ⚠️ 装之前先确认版本：`adb shell getprop ro.wt.version`
+> 不是 `...T0548-202307010024` 就先刷系统包，否则可能黑屏。
+
 
 ---
 
